@@ -1,0 +1,23 @@
+[project]
+name = "causal-vae3d"
+version = "0.1.0"
+description = "Zero-seam halo-exact wavefront-streaming 3D causal video VAE decoder for dual-tier consumer and cloud GPUs"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ixapta" }]
+dependencies = [
+    "numpy>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Ixapta/causal-vae3d"
+Repository = "https://github.com/Ixapta/causal-vae3d"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

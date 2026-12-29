@@ -1,0 +1,4 @@
+IXAPTA_VAE3D_1 {
+  global: ixapta_vae3d_*;
+  local: *;
+};
